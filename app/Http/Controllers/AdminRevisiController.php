@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Ikpa;
 use App\Models\Keberatan;
+use App\Models\Revisi;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Session;
@@ -34,7 +35,7 @@ class AdminRevisiController extends Controller
     }
     public function detail($id)
     {
-        $data = Ikpa::find($id);
+        $data = Revisi::find($id);
 
         $revisi = $data->revisi->map(function ($item) {
             $item->pp = $item->pagu_awal === $item->pagu_akhir ? 'Tidak' : 'Ya';

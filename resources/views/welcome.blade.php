@@ -164,347 +164,349 @@
 
 <body class="font-poppins bg-gradient-to-br from-blue-50 via-white to-indigo-50 min-h-screen">
     <div class="min-h-screen flex flex-col">
-    <!--====== NAVBAR PART START ======-->
-    <nav
-        class="bg-gradient-to-r from-blue-600/90 via-indigo-600/90 to-purple-600/90 backdrop-blur-lg shadow-lg sticky top-0 z-50 border-b border-white/20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-16">
-                <!-- Logo -->
-                <div class="flex-shrink-0">
-                    <a href="/" class="flex items-center space-x-3 group">
-                        <div class="relative">
-                            <div
-                                class="absolute inset-0 bg-white/20 backdrop-blur-sm rounded-lg blur-lg opacity-75 group-hover:opacity-100 transition-opacity duration-300">
-                            </div>
-                            <img src="/logo/peka.png" alt="PEKA APBD" class="relative h-12 w-auto rounded-lg" />
-                        </div>
-                        <div>
-                            <span class="font-bold text-xl text-white">PEKA APBD</span>
-                            <p class="text-xs text-blue-100">Sistem Evaluasi Kinerja</p>
-                        </div>
-                    </a>
-                </div>
-
-                <!-- Desktop Navigation -->
-                <div class="hidden md:block">
-                    <div class="ml-10 flex items-baseline space-x-4">
-                        <a href="#beranda"
-                            class="relative text-white bg-white/20 backdrop-blur-sm px-6 py-2 rounded-full font-medium text-sm hover:bg-white/30 transform hover:scale-105 transition-all duration-300 border border-white/30">
-                            Beranda
-                        </a>
-                        <a href="/login"
-                            class="relative text-white bg-white/20 backdrop-blur-sm px-6 py-2 rounded-full font-medium text-sm hover:bg-white/30 transform hover:scale-105 transition-all duration-300 border border-white/30">
-                            Masuk
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Mobile menu button -->
-                <div class="md:hidden">
-                    <button type="button" id="mobile-menu-button"
-                        class="bg-white/20 backdrop-blur-sm p-2 rounded-lg text-white hover:bg-white/30 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white transition-all duration-300 border border-white/30">
-                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M4 6h16M4 12h16M4 18h16" />
-                        </svg>
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Mobile menu -->
-        <div id="mobile-menu"
-            class="hidden md:hidden bg-gradient-to-r from-blue-600/95 via-indigo-600/95 to-purple-600/95 backdrop-blur-lg border-t border-white/20">
-            <div class="px-2 pt-2 pb-3 space-y-1">
-                <a href="#beranda"
-                    class="bg-white/20 backdrop-blur-sm text-white block px-3 py-2 rounded-md text-base font-medium border border-white/30">Beranda</a>
-                <a href="#fitur"
-                    class="text-white hover:bg-white/20 block px-3 py-2 rounded-md text-base font-medium transition-all duration-300">Fitur</a>
-                <a href="#tentang"
-                    class="text-white hover:bg-white/20 block px-3 py-2 rounded-md text-base font-medium transition-all duration-300">Tentang</a>
-                <a href="/login"
-                    class="text-white hover:bg-white/20 block px-3 py-2 rounded-md text-base font-medium transition-all duration-300">Masuk</a>
-            </div>
-        </div>
-    </nav>
-
-    <!--====== HERO SECTION START ======-->
-    <section class="relative overflow-hidden pt-2 pb-8 flex-1">
-        <!-- Animated Background -->
-        <div class="absolute inset-0">
-            <div
-                class="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-blue-300 to-indigo-300 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-pulse">
-            </div>
-            <div
-                class="absolute top-40 right-10 w-72 h-72 bg-gradient-to-r from-purple-300 to-pink-300 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-pulse animation-delay-2000">
-            </div>
-            <div
-                class="absolute bottom-20 left-1/2 w-72 h-72 bg-gradient-to-r from-yellow-300 to-orange-300 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-pulse animation-delay-4000">
-            </div>
-        </div>
-
-        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid lg:grid-cols-12 gap-8 items-start pt-8">
-
-                <!-- Mayor Section -->
-                <div class="lg:col-span-3 animate-slide-in-left">
-                    <div class="group relative">
-                        <!-- Glow Effect Background -->
-                        <div
-                            class="absolute -inset-4 bg-gradient-to-r from-blue-500/20 to-purple-600/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-500 opacity-75">
-                        </div>
-
-                        <!-- Main Card -->
-                        <div
-                            class="relative bg-white/90 backdrop-blur-2xl rounded-3xl shadow-2xl border border-white/50 overflow-hidden card-hover">
-                            <!-- Gradient Top Border -->
-                            <div class="h-2 bg-gradient-to-r from-blue-500 via-blue-600 to-purple-600"></div>
-
-                            <!-- Image Container with Decorative Frame -->
-                            <div class="relative p-6 pb-0">
-                                <div class="relative mx-auto w-48 h-64">
-                                    <!-- Decorative Background Circle -->
-                                    <div
-                                        class="absolute inset-0 bg-gradient-to-br from-blue-100 to-purple-100 rounded-2xl transform rotate-3">
-                                    </div>
-                                    <div
-                                        class="absolute inset-0 bg-gradient-to-tr from-purple-100 to-pink-100 rounded-2xl transform -rotate-3">
-                                    </div>
-
-                                    <!-- Image Frame -->
-                                    <div
-                                        class="relative bg-white rounded-2xl shadow-xl p-2 transform hover:scale-105 transition-transform duration-500">
-                                        <div class="relative overflow-hidden rounded-xl">
-                                            <img src="/images/walikota.jpeg" alt="Walikota"
-                                                class="w-full h-60 object-contain">
-                                            <!-- Overlay Gradient -->
-                                            <div
-                                                class="absolute inset-0 bg-gradient-to-t from-blue-600/20 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300">
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <!-- Decorative Elements -->
-                                    <div
-                                        class="absolute -top-2 -right-2 w-6 h-6 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full shadow-lg">
-                                    </div>
-                                    <div
-                                        class="absolute -bottom-2 -left-2 w-4 h-4 bg-gradient-to-br from-purple-500 to-pink-600 rounded-full shadow-lg">
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Content Section -->
-                            <div class="p-6 pt-4 text-center space-y-4">
-                                <!-- Name with Decorative Underline -->
-                                <div class="relative">
-                                    <h3 class="text-xl font-bold text-gray-900 relative z-10">H. Muhammad Yamin</h3>
-                                    <div
-                                        class="absolute -bottom-1 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full">
-                                    </div>
-                                </div>
-
-                                <!-- Role Badge with Animation -->
-                                <div class="relative inline-block">
-                                    <div
-                                        class="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full blur-lg opacity-50 animate-pulse">
-                                    </div>
-                                    <div
-                                        class="relative px-6 py-2 bg-gradient-to-r from-blue-600 to-purple-600 rounded-full text-sm font-bold text-white shadow-lg transform hover:scale-105 transition-transform duration-300">
-                                        <i class="fas fa-user-tie mr-2"></i>
-                                        Walikota
-                                    </div>
-                                </div>
-
-                                <!-- Quote with Quotes Icon -->
+        <!--====== NAVBAR PART START ======-->
+        <nav
+            class="bg-gradient-to-r from-blue-600/90 via-indigo-600/90 to-purple-600/90 backdrop-blur-lg shadow-lg sticky top-0 z-50 border-b border-white/20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16">
+                    <!-- Logo -->
+                    <div class="flex-shrink-0">
+                        <a href="/" class="flex items-center space-x-3 group">
+                            <div class="relative">
                                 <div
-                                    class="relative px-4 py-3 bg-gradient-to-br from-blue-50 to-purple-50 rounded-2xl border border-blue-100">
-                                    <i class="fas fa-quote-left text-blue-400 absolute top-2 left-2 text-xs"></i>
-                                    <p class="text-gray-700 text-sm italic leading-relaxed px-6">
-                                        Transparansi dan akuntabilitas adalah fondasi pembangunan daerah yang
-                                        berkelanjutan.
-                                    </p>
-                                    <i class="fas fa-quote-right text-purple-400 absolute bottom-2 right-2 text-xs"></i>
+                                    class="absolute inset-0 bg-white/20 backdrop-blur-sm rounded-lg blur-lg opacity-75 group-hover:opacity-100 transition-opacity duration-300">
                                 </div>
-
+                                <img src="/logo/peka.png" alt="PEKA APBD" class="relative h-12 w-auto rounded-lg" />
                             </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Main Content -->
-                <div class="lg:col-span-6 text-center space-y-8 animate-fade-in-up">
-                    <!-- Badge -->
-
-                    <!-- Logo and Title Container -->
-                    <div class="flex items-center justify-center gap-6 mb-8">
-                        <!-- Logo -->
-                        <div
-                            class="flex-shrink-0 w-24 h-24 bg-white/80 backdrop-blur-xl rounded-3xl shadow-2xl border border-white/30 animate-float flex items-center justify-center">
-                            <img src="/logo/peka.png" alt="PEKA APBD" class="w-16 h-16">
-                        </div>
-
-                        <!-- Main Title -->
-                        <div class="text-left">
-                            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
-                                <span
-                                    class="block bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 bg-clip-text text-transparent animate-gradient bg-300">
-                                    PEKA
-                                </span>
-                                <span
-                                    class="block bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent animate-gradient bg-300 animation-delay-1000">
-                                    APBD
-                                </span>
-                            </h1>
-                        </div>
-                    </div>
-
-                    <!-- Subtitle -->
-                    <p class="text-2xl text-gray-700 font-semibold">
-                        Penilaian dan Evaluasi Kinerja APBD
-                    </p>
-
-                    <!-- Description -->
-                    <p class="text-lg md:text-xl text-gray-600 leading-relaxed max-w-3xl mx-auto">
-                        Platform modern dan terintegrasi untuk monitoring, evaluasi, dan analisis kinerja Anggaran
-                        Pendapatan dan Belanja Daerah dengan teknologi terkini yang user-friendly.
-                    </p>
-
-                    <!-- CTA Buttons -->
-                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="/login"
-                            class="group relative inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold rounded-2xl hover:from-blue-700 hover:to-indigo-700 transform hover:scale-105 transition-all duration-300 shadow-2xl hover:shadow-3xl">
-                            <span class="relative z-10">Masuk Sistem</span>
-                            <i
-                                class="fas fa-sign-in-alt relative z-10 ml-3 group-hover:translate-x-1 transition-transform duration-300"></i>
-                            <div
-                                class="absolute inset-0 bg-gradient-to-r from-blue-700 to-indigo-700 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <div>
+                                <span class="font-bold text-xl text-white">PEKA APBD</span>
+                                <p class="text-xs text-blue-100">Sistem Evaluasi Kinerja</p>
                             </div>
                         </a>
+                    </div>
 
-                        <button
-                            class="group inline-flex items-center justify-center px-8 py-4 bg-white/80 backdrop-blur-sm text-gray-700 font-bold rounded-2xl border-2 border-gray-200 hover:border-blue-300 hover:bg-gradient-to-r hover:from-blue-50 hover:to-indigo-50 transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl">
-                            <i class="fas fa-play-circle w-5 h-5 mr-2 group-hover:animate-bounce"></i>
-                            Lihat Demo
+                    <!-- Desktop Navigation -->
+                    <div class="hidden md:block">
+                        <div class="ml-10 flex items-baseline space-x-4">
+                            <a href="#beranda"
+                                class="relative text-white bg-white/20 backdrop-blur-sm px-6 py-2 rounded-full font-medium text-sm hover:bg-white/30 transform hover:scale-105 transition-all duration-300 border border-white/30">
+                                Beranda
+                            </a>
+                            <a href="/login"
+                                class="relative text-white bg-white/20 backdrop-blur-sm px-6 py-2 rounded-full font-medium text-sm hover:bg-white/30 transform hover:scale-105 transition-all duration-300 border border-white/30">
+                                Masuk
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Mobile menu button -->
+                    <div class="md:hidden">
+                        <button type="button" id="mobile-menu-button"
+                            class="bg-white/20 backdrop-blur-sm p-2 rounded-lg text-white hover:bg-white/30 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white transition-all duration-300 border border-white/30">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h16M4 18h16" />
+                            </svg>
                         </button>
                     </div>
-
-                    <!-- Features -->
-                    <div class="grid grid-cols-3 gap-4 pt-8">
-                        <div class="text-center">
-                            <div
-                                class="text-3xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
-                                150+</div>
-                            <div class="text-sm text-gray-600">Instansi</div>
-                        </div>
-                        <div class="text-center">
-                            <div
-                                class="text-3xl font-bold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">
-                                99.9%</div>
-                            <div class="text-sm text-gray-600">Uptime</div>
-                        </div>
-                        <div class="text-center">
-                            <div
-                                class="text-3xl font-bold bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
-                                24/7</div>
-                            <div class="text-sm text-gray-600">Support</div>
-                        </div>
-                    </div>
                 </div>
+            </div>
 
-                <!-- Vice Mayor Section -->
-                <div class="lg:col-span-3 animate-slide-in-right">
-                    <div class="group relative">
-                        <!-- Glow Effect Background -->
-                        <div
-                            class="absolute -inset-4 bg-gradient-to-r from-purple-500/20 to-pink-600/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-500 opacity-75">
-                        </div>
+            <!-- Mobile menu -->
+            <div id="mobile-menu"
+                class="hidden md:hidden bg-gradient-to-r from-blue-600/95 via-indigo-600/95 to-purple-600/95 backdrop-blur-lg border-t border-white/20">
+                <div class="px-2 pt-2 pb-3 space-y-1">
+                    <a href="#beranda"
+                        class="bg-white/20 backdrop-blur-sm text-white block px-3 py-2 rounded-md text-base font-medium border border-white/30">Beranda</a>
+                    <a href="#fitur"
+                        class="text-white hover:bg-white/20 block px-3 py-2 rounded-md text-base font-medium transition-all duration-300">Fitur</a>
+                    <a href="#tentang"
+                        class="text-white hover:bg-white/20 block px-3 py-2 rounded-md text-base font-medium transition-all duration-300">Tentang</a>
+                    <a href="/login"
+                        class="text-white hover:bg-white/20 block px-3 py-2 rounded-md text-base font-medium transition-all duration-300">Masuk</a>
+                </div>
+            </div>
+        </nav>
 
-                        <!-- Main Card -->
-                        <div
-                            class="relative bg-white/90 backdrop-blur-2xl rounded-3xl shadow-2xl border border-white/50 overflow-hidden card-hover">
-                            <!-- Gradient Top Border -->
-                            <div class="h-2 bg-gradient-to-r from-purple-500 via-purple-600 to-pink-600"></div>
+        <!--====== HERO SECTION START ======-->
+        <section class="relative overflow-hidden pt-2 pb-8 flex-1">
+            <!-- Animated Background -->
+            <div class="absolute inset-0">
+                <div
+                    class="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-blue-300 to-indigo-300 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-pulse">
+                </div>
+                <div
+                    class="absolute top-40 right-10 w-72 h-72 bg-gradient-to-r from-purple-300 to-pink-300 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-pulse animation-delay-2000">
+                </div>
+                <div
+                    class="absolute bottom-20 left-1/2 w-72 h-72 bg-gradient-to-r from-yellow-300 to-orange-300 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-pulse animation-delay-4000">
+                </div>
+            </div>
 
-                            <!-- Image Container with Decorative Frame -->
-                            <div class="relative p-6 pb-0">
-                                <div class="relative mx-auto w-48 h-64">
-                                    <!-- Decorative Background Circle -->
-                                    <div
-                                        class="absolute inset-0 bg-gradient-to-br from-purple-100 to-pink-100 rounded-2xl transform rotate-3">
-                                    </div>
-                                    <div
-                                        class="absolute inset-0 bg-gradient-to-tr from-pink-100 to-rose-100 rounded-2xl transform -rotate-3">
-                                    </div>
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-12 gap-8 items-start pt-8">
 
-                                    <!-- Image Frame -->
-                                    <div
-                                        class="relative bg-white rounded-2xl shadow-xl p-2 transform hover:scale-105 transition-transform duration-500">
-                                        <div class="relative overflow-hidden rounded-xl">
-                                            <img src="/images/wakilwalikota.jpeg" alt="Wakil Walikota"
-                                                class="w-full h-60 object-contain">
-                                            <!-- Overlay Gradient -->
-                                            <div
-                                                class="absolute inset-0 bg-gradient-to-t from-purple-600/20 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300">
+                    <!-- Mayor Section -->
+                    <div class="lg:col-span-3 animate-slide-in-left">
+                        <div class="group relative">
+                            <!-- Glow Effect Background -->
+                            <div
+                                class="absolute -inset-4 bg-gradient-to-r from-blue-500/20 to-purple-600/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-500 opacity-75">
+                            </div>
+
+                            <!-- Main Card -->
+                            <div
+                                class="relative bg-white/90 backdrop-blur-2xl rounded-3xl shadow-2xl border border-white/50 overflow-hidden card-hover">
+                                <!-- Gradient Top Border -->
+                                <div class="h-2 bg-gradient-to-r from-blue-500 via-blue-600 to-purple-600"></div>
+
+                                <!-- Image Container with Decorative Frame -->
+                                <div class="relative p-6 pb-0">
+                                    <div class="relative mx-auto w-48 h-64">
+                                        <!-- Decorative Background Circle -->
+                                        <div
+                                            class="absolute inset-0 bg-gradient-to-br from-blue-100 to-purple-100 rounded-2xl transform rotate-3">
+                                        </div>
+                                        <div
+                                            class="absolute inset-0 bg-gradient-to-tr from-purple-100 to-pink-100 rounded-2xl transform -rotate-3">
+                                        </div>
+
+                                        <!-- Image Frame -->
+                                        <div
+                                            class="relative bg-white rounded-2xl shadow-xl p-2 transform hover:scale-105 transition-transform duration-500">
+                                            <div class="relative overflow-hidden rounded-xl">
+                                                <img src="/images/walikota.jpeg" alt="Walikota"
+                                                    class="w-full h-60 object-contain">
+                                                <!-- Overlay Gradient -->
+                                                <div
+                                                    class="absolute inset-0 bg-gradient-to-t from-blue-600/20 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300">
+                                                </div>
                                             </div>
+                                        </div>
+
+                                        <!-- Decorative Elements -->
+                                        <div
+                                            class="absolute -top-2 -right-2 w-6 h-6 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full shadow-lg">
+                                        </div>
+                                        <div
+                                            class="absolute -bottom-2 -left-2 w-4 h-4 bg-gradient-to-br from-purple-500 to-pink-600 rounded-full shadow-lg">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Content Section -->
+                                <div class="p-6 pt-4 text-center space-y-4">
+                                    <!-- Name with Decorative Underline -->
+                                    <div class="relative">
+                                        <h3 class="text-xl font-bold text-gray-900 relative z-10">H. Muhammad Yamin</h3>
+                                        <div
+                                            class="absolute -bottom-1 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full">
                                         </div>
                                     </div>
 
-                                    <!-- Decorative Elements -->
-                                    <div
-                                        class="absolute -top-2 -right-2 w-6 h-6 bg-gradient-to-br from-purple-500 to-pink-600 rounded-full shadow-lg">
+                                    <!-- Role Badge with Animation -->
+                                    <div class="relative inline-block">
+                                        <div
+                                            class="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full blur-lg opacity-50 animate-pulse">
+                                        </div>
+                                        <div
+                                            class="relative px-6 py-2 bg-gradient-to-r from-blue-600 to-purple-600 rounded-full text-sm font-bold text-white shadow-lg transform hover:scale-105 transition-transform duration-300">
+                                            <i class="fas fa-user-tie mr-2"></i>
+                                            Walikota
+                                        </div>
                                     </div>
+
+                                    <!-- Quote with Quotes Icon -->
                                     <div
-                                        class="absolute -bottom-2 -left-2 w-4 h-4 bg-gradient-to-br from-pink-500 to-rose-600 rounded-full shadow-lg">
+                                        class="relative px-4 py-3 bg-gradient-to-br from-blue-50 to-purple-50 rounded-2xl border border-blue-100">
+                                        <i class="fas fa-quote-left text-blue-400 absolute top-2 left-2 text-xs"></i>
+                                        <p class="text-gray-700 text-sm italic leading-relaxed px-6">
+                                            Transparansi dan akuntabilitas adalah fondasi pembangunan daerah yang
+                                            berkelanjutan.
+                                        </p>
+                                        <i
+                                            class="fas fa-quote-right text-purple-400 absolute bottom-2 right-2 text-xs"></i>
                                     </div>
+
                                 </div>
                             </div>
+                        </div>
+                    </div>
 
-                            <!-- Content Section -->
-                            <div class="p-6 pt-4 text-center space-y-4">
-                                <!-- Name with Decorative Underline -->
-                                <div class="relative">
-                                    <h3 class="text-xl font-bold text-gray-900 relative z-10">Hj. Ananda
-                                    </h3>
-                                    <div
-                                        class="absolute -bottom-1 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full">
-                                    </div>
-                                </div>
+                    <!-- Main Content -->
+                    <div class="lg:col-span-6 text-center space-y-8 animate-fade-in-up">
+                        <!-- Badge -->
 
-                                <!-- Role Badge with Animation -->
-                                <div class="relative inline-block">
-                                    <div
-                                        class="absolute inset-0 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full blur-lg opacity-50 animate-pulse">
-                                    </div>
-                                    <div
-                                        class="relative px-6 py-2 bg-gradient-to-r from-purple-600 to-pink-600 rounded-full text-sm font-bold text-white shadow-lg transform hover:scale-105 transition-transform duration-300">
-                                        <i class="fas fa-user-tie mr-2"></i>
-                                        Wakil Walikota
-                                    </div>
-                                </div>
+                        <!-- Logo and Title Container -->
+                        <div class="flex items-center justify-center gap-6 mb-8">
+                            <!-- Logo -->
+                            <div
+                                class="flex-shrink-0 w-24 h-24 bg-white/80 backdrop-blur-xl rounded-3xl shadow-2xl border border-white/30 animate-float flex items-center justify-center">
+                                <img src="/logo/peka.png" alt="PEKA APBD" class="w-16 h-16">
+                            </div>
 
-                                <!-- Quote with Quotes Icon -->
+                            <!-- Main Title -->
+                            <div class="text-left">
+                                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+                                    <span
+                                        class="block bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 bg-clip-text text-transparent animate-gradient bg-300">
+                                        PEKA
+                                    </span>
+                                    <span
+                                        class="block bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent animate-gradient bg-300 animation-delay-1000">
+                                        APBD
+                                    </span>
+                                </h1>
+                            </div>
+                        </div>
+
+                        <!-- Subtitle -->
+                        <p class="text-2xl text-gray-700 font-semibold">
+                            Penilaian dan Evaluasi Kinerja APBD
+                        </p>
+
+                        <!-- Description -->
+                        <p class="text-lg md:text-xl text-gray-600 leading-relaxed max-w-3xl mx-auto">
+                            Platform modern dan terintegrasi untuk monitoring, evaluasi, dan analisis kinerja Anggaran
+                            Pendapatan dan Belanja Daerah dengan teknologi terkini yang user-friendly.
+                        </p>
+
+                        <!-- CTA Buttons -->
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="/login"
+                                class="group relative inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold rounded-2xl hover:from-blue-700 hover:to-indigo-700 transform hover:scale-105 transition-all duration-300 shadow-2xl hover:shadow-3xl">
+                                <span class="relative z-10">Masuk Sistem</span>
+                                <i
+                                    class="fas fa-sign-in-alt relative z-10 ml-3 group-hover:translate-x-1 transition-transform duration-300"></i>
                                 <div
-                                    class="relative px-4 py-3 bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl border border-purple-100">
-                                    <i class="fas fa-quote-left text-purple-400 absolute top-2 left-2 text-xs"></i>
-                                    <p class="text-gray-700 text-sm italic leading-relaxed px-6">
-                                        Inovasi teknologi adalah kunci untuk pemerintahan yang lebih efisien dan
-                                        transparan.
-                                    </p>
-                                    <i class="fas fa-quote-right text-pink-400 absolute bottom-2 right-2 text-xs"></i>
+                                    class="absolute inset-0 bg-gradient-to-r from-blue-700 to-indigo-700 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                </div>
+                            </a>
+
+                            <button
+                                class="group inline-flex items-center justify-center px-8 py-4 bg-white/80 backdrop-blur-sm text-gray-700 font-bold rounded-2xl border-2 border-gray-200 hover:border-blue-300 hover:bg-gradient-to-r hover:from-blue-50 hover:to-indigo-50 transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl">
+                                <i class="fas fa-play-circle w-5 h-5 mr-2 group-hover:animate-bounce"></i>
+                                Lihat Demo
+                            </button>
+                        </div>
+
+                        <!-- Features -->
+                        {{-- <div class="grid grid-cols-3 gap-4 pt-8">
+                            <div class="text-center">
+                                <div
+                                    class="text-3xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+                                    150+</div>
+                                <div class="text-sm text-gray-600">Instansi</div>
+                            </div>
+                            <div class="text-center">
+                                <div
+                                    class="text-3xl font-bold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">
+                                    99.9%</div>
+                                <div class="text-sm text-gray-600">Uptime</div>
+                            </div>
+                            <div class="text-center">
+                                <div
+                                    class="text-3xl font-bold bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
+                                    24/7</div>
+                                <div class="text-sm text-gray-600">Support</div>
+                            </div>
+                        </div> --}}
+                    </div>
+
+                    <!-- Vice Mayor Section -->
+                    <div class="lg:col-span-3 animate-slide-in-right">
+                        <div class="group relative">
+                            <!-- Glow Effect Background -->
+                            <div
+                                class="absolute -inset-4 bg-gradient-to-r from-purple-500/20 to-pink-600/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-500 opacity-75">
+                            </div>
+
+                            <!-- Main Card -->
+                            <div
+                                class="relative bg-white/90 backdrop-blur-2xl rounded-3xl shadow-2xl border border-white/50 overflow-hidden card-hover">
+                                <!-- Gradient Top Border -->
+                                <div class="h-2 bg-gradient-to-r from-purple-500 via-purple-600 to-pink-600"></div>
+
+                                <!-- Image Container with Decorative Frame -->
+                                <div class="relative p-6 pb-0">
+                                    <div class="relative mx-auto w-48 h-64">
+                                        <!-- Decorative Background Circle -->
+                                        <div
+                                            class="absolute inset-0 bg-gradient-to-br from-purple-100 to-pink-100 rounded-2xl transform rotate-3">
+                                        </div>
+                                        <div
+                                            class="absolute inset-0 bg-gradient-to-tr from-pink-100 to-rose-100 rounded-2xl transform -rotate-3">
+                                        </div>
+
+                                        <!-- Image Frame -->
+                                        <div
+                                            class="relative bg-white rounded-2xl shadow-xl p-2 transform hover:scale-105 transition-transform duration-500">
+                                            <div class="relative overflow-hidden rounded-xl">
+                                                <img src="/images/wakilwalikota.jpeg" alt="Wakil Walikota"
+                                                    class="w-full h-60 object-contain">
+                                                <!-- Overlay Gradient -->
+                                                <div
+                                                    class="absolute inset-0 bg-gradient-to-t from-purple-600/20 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300">
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Decorative Elements -->
+                                        <div
+                                            class="absolute -top-2 -right-2 w-6 h-6 bg-gradient-to-br from-purple-500 to-pink-600 rounded-full shadow-lg">
+                                        </div>
+                                        <div
+                                            class="absolute -bottom-2 -left-2 w-4 h-4 bg-gradient-to-br from-pink-500 to-rose-600 rounded-full shadow-lg">
+                                        </div>
+                                    </div>
                                 </div>
 
+                                <!-- Content Section -->
+                                <div class="p-6 pt-4 text-center space-y-4">
+                                    <!-- Name with Decorative Underline -->
+                                    <div class="relative">
+                                        <h3 class="text-xl font-bold text-gray-900 relative z-10">Hj. Ananda
+                                        </h3>
+                                        <div
+                                            class="absolute -bottom-1 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full">
+                                        </div>
+                                    </div>
+
+                                    <!-- Role Badge with Animation -->
+                                    <div class="relative inline-block">
+                                        <div
+                                            class="absolute inset-0 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full blur-lg opacity-50 animate-pulse">
+                                        </div>
+                                        <div
+                                            class="relative px-6 py-2 bg-gradient-to-r from-purple-600 to-pink-600 rounded-full text-sm font-bold text-white shadow-lg transform hover:scale-105 transition-transform duration-300">
+                                            <i class="fas fa-user-tie mr-2"></i>
+                                            Wakil Walikota
+                                        </div>
+                                    </div>
+
+                                    <!-- Quote with Quotes Icon -->
+                                    <div
+                                        class="relative px-4 py-3 bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl border border-purple-100">
+                                        <i class="fas fa-quote-left text-purple-400 absolute top-2 left-2 text-xs"></i>
+                                        <p class="text-gray-700 text-sm italic leading-relaxed px-6">
+                                            Inovasi teknologi adalah kunci untuk pemerintahan yang lebih efisien dan
+                                            transparan.
+                                        </p>
+                                        <i
+                                            class="fas fa-quote-right text-pink-400 absolute bottom-2 right-2 text-xs"></i>
+                                    </div>
+
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!--====== Mobile Menu Script ======-->
-    <script>
-        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+        <!--====== Mobile Menu Script ======-->
+        <script>
+            document.getElementById('mobile-menu-button').addEventListener('click', function() {
             const menu = document.getElementById('mobile-menu');
             menu.classList.toggle('hidden');
         });
@@ -517,7 +519,7 @@
                 menu.classList.add('hidden');
             }
         });
-    </script>
+        </script>
     </div>
 </body>
 
