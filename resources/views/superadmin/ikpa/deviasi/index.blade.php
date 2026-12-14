@@ -1,6 +1,20 @@
 @extends('layouts.app')
 
 @section('content')
+@if(session('success'))
+<div class="alert alert-success alert-dismissible">
+    <button type="button" class="close" data-dismiss="alert">&times;</button>
+    {{ session('success') }}
+</div>
+@endif
+
+@if(session('error'))
+<div class="alert alert-danger alert-dismissible">
+    <button type="button" class="close" data-dismiss="alert">&times;</button>
+    {{ session('error') }}
+</div>
+@endif
+
 <div class="row">
     <div class="col-12">
         <div class="card">
@@ -12,10 +26,18 @@
                         Excel</a>
                     <a href="/superadmin/ikpa/deviasi/add" class='btn btn-sm btn-primary'>Tambah
                         Data</a>
-                    <a href="/superadmin/ikpa/deviasi/insert-all-2025" class='btn btn-sm btn-success'
-                        onclick="return confirm('Apakah Anda yakin ingin menambahkan data deviasi untuk semua SKPD tahun 2025?');">
-                        <i class="fa fa-plus"></i> Masukkan Semua SKPD Tahun 2025
-                    </a>
+                    <div class="d-flex align-items-center gap-2">
+                        <select id="tahun_input" class="form-control form-control-sm" style="width: 100px;"
+                            onchange="filterByTahun()">
+                            <option value="">Semua Tahun</option>
+                            <option value="2024" {{ ($tahun ?? '') == '2024' ? 'selected' : '' }}>2024</option>
+                            <option value="2025" {{ ($tahun ?? '') == '2025' ? 'selected' : '' }}>2025</option>
+                            <option value="2026" {{ ($tahun ?? '') == '2026' ? 'selected' : '' }}>2026</option>
+                        </select>
+                        <button type="button" class="btn btn-success btn-sm" onclick="insertAllSkpd()">
+                            <i class="fa fa-plus"></i> Masukkan Semua SKPD
+                        </button>
+                    </div>
                 </div>
             </div>
             <!-- /.card-header -->
@@ -135,3 +157,29 @@
 </div>
 
 @endsection
+
+@push('js')
+<script>
+    function filterByTahun() {
+        const tahun = document.getElementById('tahun_input').value;
+        const url = new URL(window.location.origin + '/superadmin/ikpa/deviasi');
+        if (tahun) {
+            url.searchParams.set('tahun', tahun);
+        }
+        window.location.href = url.toString();
+    }
+
+    function insertAllSkpd() {
+        const tahun = document.getElementById('tahun_input').value;
+
+        if (!tahun) {
+            alert('Silakan pilih tahun terlebih dahulu!');
+            return;
+        }
+
+        if (confirm(`Apakah Anda yakin ingin menambahkan data deviasi untuk semua SKPD tahun ${tahun}?`)) {
+            window.location.href = `/superadmin/ikpa/deviasi/insert-all-skpd?tahun=${tahun}`;
+        }
+    }
+</script>
+@endpush

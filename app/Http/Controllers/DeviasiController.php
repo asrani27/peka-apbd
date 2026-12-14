@@ -18,7 +18,7 @@ class DeviasiController extends Controller
 {
     public function tarikdata($kode_skpd, $tahun)
     {
-        $url = "https://kenangan.banjarmasinkota.go.id/api/rfk/{$kode_skpd}/{$tahun}";
+        $url = "https://kenangan.banjarmasinkota.go.id/api/realisasi-keuangan/{$kode_skpd}/{$tahun}";
 
         // Ambil data dari API eksternal
         $response = Http::timeout(30)->get($url);
@@ -30,7 +30,15 @@ class DeviasiController extends Controller
             ], 500);
         }
 
-        $jsonData = $response->json();
+        $jsonData = $response->json('data');
+
+        if (!$jsonData) {
+            Session::flash('error', 'Data realisasi keuangan tidak ditemukan untuk SKPD dan tahun tersebut.');
+            return back();
+        }
+
+        $rencanaKeuangan = $jsonData['rencana_keuangan'] ?? [];
+        $realisasiKeuangan = $jsonData['realisasi_keuangan'] ?? [];
 
         // Daftar bulan berurutan
         $bulanList = [
@@ -48,30 +56,30 @@ class DeviasiController extends Controller
             'desember'
         ];
 
+        $skpd = Skpd::where('kode_skpd', $kode_skpd)->first();
+        if (!$skpd) {
+            Session::flash('error', "SKPD dengan kode {$kode_skpd} tidak ditemukan.");
+            return back();
+        }
+
         foreach ($bulanList as $namaBulan) {
 
-            if (!isset($jsonData[$namaBulan])) {
-                continue; // skip jika tidak ada datanya
-            }
+            // Rencana (kode 5.1 - 5.4)
+            $r51 = $rencanaKeuangan['5.1'][$namaBulan] ?? 0;
+            $r52 = $rencanaKeuangan['5.2'][$namaBulan] ?? 0;
+            $r53 = $rencanaKeuangan['5.3'][$namaBulan] ?? 0;
+            $r54 = $rencanaKeuangan['5.4'][$namaBulan] ?? 0;
 
-            $item = $jsonData[$namaBulan];
-
-            // Rencana
-            $r51 = $item['rencana']['5.1'] ?? 0;
-            $r52 = $item['rencana']['5.2'] ?? 0;
-            $r53 = $item['rencana']['5.3'] ?? 0;
-            $r54 = $item['rencana']['5.4'] ?? 0;
-
-            // Realisasi
-            $re51 = $item['realisasi']['5.1'] ?? 0;
-            $re52 = $item['realisasi']['5.2'] ?? 0;
-            $re53 = $item['realisasi']['5.3'] ?? 0;
-            $re54 = $item['realisasi']['5.4'] ?? 0;
+            // Realisasi (kode 5.1 - 5.4)
+            $re51 = $realisasiKeuangan['5.1'][$namaBulan] ?? 0;
+            $re52 = $realisasiKeuangan['5.2'][$namaBulan] ?? 0;
+            $re53 = $realisasiKeuangan['5.3'][$namaBulan] ?? 0;
+            $re54 = $realisasiKeuangan['5.4'][$namaBulan] ?? 0;
 
             // Simpan ke DeviasiDetail
             DeviasiDetail::updateOrCreate(
                 [
-                    'skpd_id' => Skpd::where('kode', $kode_skpd)->first()->id,
+                    'skpd_id' => $skpd->id,
                     'tahun'   => $tahun,
                     'bulan'   => ucfirst($namaBulan) // contoh: Januari, Februari
                 ],
@@ -92,20 +100,33 @@ class DeviasiController extends Controller
         return back();
     }
 
-    public function index()
+    public function index(Request $request)
     {
-        $data = Deviasi::join('skpd', 'deviasi.skpd_id', '=', 'skpd.id')
+        $tahun = $request->get('tahun');
+
+        $query = Deviasi::join('skpd', 'deviasi.skpd_id', '=', 'skpd.id')
             ->orderBy('skpd.kode', 'ASC')
-            ->select('deviasi.*')
-            ->get();
-        return view('superadmin.ikpa.deviasi.index', compact('data'));
+            ->select('deviasi.*');
+
+        if ($tahun) {
+            $query->where('deviasi.tahun', $tahun);
+        }
+
+        $data = $query->get();
+        return view('superadmin.ikpa.deviasi.index', compact('data', 'tahun'));
     }
 
-    public function insertAllSkpd2025()
+    public function insertAllSkpd(Request $request)
     {
+        // Validate year
+        $tahun = (int) ($request->tahun ?? 2025);
+        if ($tahun < 2024 || $tahun > 2026) {
+            Session::flash('error', 'Tahun harus antara 2024-2026!');
+            return back();
+        }
+
         DB::beginTransaction();
         try {
-            $tahun = 2025;
             $skpdList = Skpd::all();
             $insertedCount = 0;
 
@@ -161,7 +182,7 @@ class DeviasiController extends Controller
 
             DB::commit();
             Session::flash('success', "Berhasil menambahkan data deviasi untuk {$insertedCount} SKPD tahun {$tahun}");
-            return back();
+            return redirect('/superadmin/ikpa/deviasi?tahun=' . $tahun);
         } catch (\Exception $e) {
             DB::rollBack();
             Session::flash('error', 'Gagal menambahkan data: ' . $e->getMessage());
