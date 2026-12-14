@@ -18,11 +18,11 @@
                     </tr>
                 </table>
                 <br />
-                <a href="/superadmin/ikpa/deviasi/detail/{{$data->skpd->kode}}/{{$data->tahun}}/tarikdata"
+                <a href="/superadmin/ikpa/deviasi/detail/{{$data->skpd->kode_skpd}}/{{$data->tahun}}/tarikdata"
                     class="btn btn-primary"><i class="fa fa-sync"></i> Tarik Data Kenangan</a>
-                
-                <a href="/superadmin/ikpa/deviasi/detail/{{$data->id}}/export-excel"
-                    class="btn btn-success"><i class="fa fa-file-excel"></i> Export Excel</a>
+
+                <a href="/superadmin/ikpa/deviasi/detail/{{$data->id}}/export-excel" class="btn btn-success"><i
+                        class="fa fa-file-excel"></i> Export Excel</a>
 
                 {{-- <div class="mt-3">
                     <div class="form-group">
