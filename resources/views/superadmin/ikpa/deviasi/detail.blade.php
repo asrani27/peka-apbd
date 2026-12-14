@@ -1,6 +1,27 @@
 @extends('layouts.app')
 
 @section('content')
+<div id="loaderOverlay" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.4); z-index:9999; align-items:center; justify-content:center;">
+    <div class="bg-white p-4 rounded text-center shadow">
+        <i class="fa fa-spinner fa-spin fa-2x text-primary"></i>
+        <div class="mt-2"><strong>Sedang menarik data dari Kenangan, mohon tunggu...</strong></div>
+    </div>
+</div>
+
+@if(session('success'))
+<div class="alert alert-success alert-dismissible">
+    <button type="button" class="close" data-dismiss="alert">&times;</button>
+    {{ session('success') }}
+</div>
+@endif
+
+@if(session('error'))
+<div class="alert alert-danger alert-dismissible">
+    <button type="button" class="close" data-dismiss="alert">&times;</button>
+    {{ session('error') }}
+</div>
+@endif
+
 <div class="row">
     <div class="col-md-12">
         <div class="card">
@@ -19,7 +40,8 @@
                 </table>
                 <br />
                 <a href="/superadmin/ikpa/deviasi/detail/{{$data->skpd->kode_skpd}}/{{$data->tahun}}/tarikdata"
-                    class="btn btn-primary"><i class="fa fa-sync"></i> Tarik Data Kenangan</a>
+                    id="btnTarikData" class="btn btn-primary" onclick="showTarikDataLoader(this)"><i
+                        class="fa fa-sync"></i> Tarik Data Kenangan</a>
 
                 <a href="/superadmin/ikpa/deviasi/detail/{{$data->id}}/export-excel" class="btn btn-success"><i
                         class="fa fa-file-excel"></i> Export Excel</a>
@@ -206,6 +228,28 @@
 
 @push('js')
 <script>
+    function showTarikDataLoader(button) {
+        if (button.dataset.loading === '1') {
+            return false;
+        }
+        button.dataset.loading = '1';
+        button.classList.add('disabled');
+        button.style.pointerEvents = 'none';
+        document.getElementById('loaderOverlay').style.display = 'flex';
+        return true;
+    }
+
+    // Sembunyikan loader saat halaman dikembalikan dari cache browser (tombol back)
+    window.addEventListener('pageshow', function() {
+        const btn = document.getElementById('btnTarikData');
+        document.getElementById('loaderOverlay').style.display = 'none';
+        if (btn) {
+            btn.dataset.loading = '0';
+            btn.classList.remove('disabled');
+            btn.style.pointerEvents = '';
+        }
+    });
+
     $(document).ready(function() {
     // Store all detail data and cumulative data for dynamic access
     const detailData = @json($data->detail);
